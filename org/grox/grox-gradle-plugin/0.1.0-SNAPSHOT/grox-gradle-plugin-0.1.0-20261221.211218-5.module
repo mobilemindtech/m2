@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.grox",
+    "module": "grox-gradle-plugin",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "grox-gradle-plugin-0.1.0-SNAPSHOT.jar",
+          "url": "grox-gradle-plugin-0.1.0-SNAPSHOT.jar",
+          "size": 199077,
+          "sha512": "9550385cce7f977e3875320d27bbcc18d8ab27e62d319142aa764578cd67ad065ede130e702cd2ba6e52b1038efa01c6b3e16e5800a66ad0b40837f39c8597ee",
+          "sha256": "a3da5be1d69bb1a868db97728d1e1d63e63d59256c859aaec92518061e5a053f",
+          "sha1": "000bef35845dc5889aebf4c08624ed8e9df6d554",
+          "md5": "b301380c680e4bcfc2e5911fc7ba73b4"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "grox-gradle-plugin-0.1.0-SNAPSHOT.jar",
+          "url": "grox-gradle-plugin-0.1.0-SNAPSHOT.jar",
+          "size": 199077,
+          "sha512": "9550385cce7f977e3875320d27bbcc18d8ab27e62d319142aa764578cd67ad065ede130e702cd2ba6e52b1038efa01c6b3e16e5800a66ad0b40837f39c8597ee",
+          "sha256": "a3da5be1d69bb1a868db97728d1e1d63e63d59256c859aaec92518061e5a053f",
+          "sha1": "000bef35845dc5889aebf4c08624ed8e9df6d554",
+          "md5": "b301380c680e4bcfc2e5911fc7ba73b4"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "grox-gradle-plugin-0.1.0-SNAPSHOT-sources.jar",
+          "url": "grox-gradle-plugin-0.1.0-SNAPSHOT-sources.jar",
+          "size": 17887,
+          "sha512": "d83e913de9691bd76bec4198e48cd4ea9980ff9caf867a878de2e3a5238030a36e7caee65885eae4a1910e9c62a229e3498f2f063f006c4efdc98f2c3b380ea5",
+          "sha256": "83ae986f9b321ae72264786bfa1f53ab8b56c1d2d997acc3ed2496695c4ac50c",
+          "sha1": "02cdc4bc3a05a6798fa802c1b6253bac38c2c3f0",
+          "md5": "f52da74e4204226d584a1ce79f6a6bd9"
+        }
+      ]
+    }
+  ]
+}
