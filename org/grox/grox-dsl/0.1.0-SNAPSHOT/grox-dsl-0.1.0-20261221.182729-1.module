@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.grox",
+    "module": "grox-dsl",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.grox",
+          "module": "grox-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-gorm",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-gsp",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-security",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-dsl-0.1.0-SNAPSHOT.jar",
+          "url": "grox-dsl-0.1.0-SNAPSHOT.jar",
+          "size": 140789,
+          "sha512": "029c1527c2fa426b3d970fa1c8e3f4b19d96d4bdacf74d93a4c8379f454914fc59a9bab42a355c2faa1a49bcb5343664f546a2f54e326b61952bc89c342d68fb",
+          "sha256": "c1a426e8ae30863e3b00839d4ddaa66a72bcfe3296565c1d1ab3809054c7bfcf",
+          "sha1": "7ba2cf326b915f8ffbf1b53b2269016fa94a9645",
+          "md5": "39fca754c5e7b0aed5e4c36b35379779"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.grox",
+          "module": "grox-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-gorm",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-gsp",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-security",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-dsl-0.1.0-SNAPSHOT.jar",
+          "url": "grox-dsl-0.1.0-SNAPSHOT.jar",
+          "size": 140789,
+          "sha512": "029c1527c2fa426b3d970fa1c8e3f4b19d96d4bdacf74d93a4c8379f454914fc59a9bab42a355c2faa1a49bcb5343664f546a2f54e326b61952bc89c342d68fb",
+          "sha256": "c1a426e8ae30863e3b00839d4ddaa66a72bcfe3296565c1d1ab3809054c7bfcf",
+          "sha1": "7ba2cf326b915f8ffbf1b53b2269016fa94a9645",
+          "md5": "39fca754c5e7b0aed5e4c36b35379779"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "grox-dsl-0.1.0-SNAPSHOT-sources.jar",
+          "url": "grox-dsl-0.1.0-SNAPSHOT-sources.jar",
+          "size": 29585,
+          "sha512": "2ea7229cc11893f01b50533664b14ffc3ce4bebc6e055ab329f2e4756cb79b9e516f7f15cc56b4e5251a84576f019510abf0d84e8c94878f3d4276a0aba6a169",
+          "sha256": "a3d708acf4b2ce4caacc26eb6168f83021db2dc362f16eee99dd310739f7c975",
+          "sha1": "d708fdfb80125951b1a88e13df9484ccbd4b97a8",
+          "md5": "3e064ccd2697db6f92d369114441f7e3"
+        }
+      ]
+    }
+  ]
+}
