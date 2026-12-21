@@ -3,32 +3,32 @@
   <groupId>org.grox</groupId>
   <artifactId>grox-assets</artifactId>
   <versioning>
-    <lastUpdated>20261221182729</lastUpdated>
+    <lastUpdated>20261221194851</lastUpdated>
     <snapshot>
-      <timestamp>20261221.182729</timestamp>
-      <buildNumber>1</buildNumber>
+      <timestamp>20261221.194851</timestamp>
+      <buildNumber>2</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.1.0-20261221.182729-1</value>
-        <updated>20261221182729</updated>
+        <value>0.1.0-20261221.194851-2</value>
+        <updated>20261221194851</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.1.0-20261221.182729-1</value>
-        <updated>20261221182729</updated>
+        <value>0.1.0-20261221.194851-2</value>
+        <updated>20261221194851</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>module</extension>
-        <value>0.1.0-20261221.182729-1</value>
-        <updated>20261221182729</updated>
+        <value>0.1.0-20261221.194851-2</value>
+        <updated>20261221194851</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.1.0-20261221.182729-1</value>
-        <updated>20261221182729</updated>
+        <value>0.1.0-20261221.194851-2</value>
+        <updated>20261221194851</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>

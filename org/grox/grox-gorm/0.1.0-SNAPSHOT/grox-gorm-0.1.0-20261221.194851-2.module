@@ -1,0 +1,119 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.grox",
+    "module": "grox-gorm",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.grox",
+          "module": "grox-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.hibernate.orm",
+          "module": "hibernate-core",
+          "version": {
+            "requires": "7.4.11.Final"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-gorm-0.1.0-SNAPSHOT.jar",
+          "url": "grox-gorm-0.1.0-SNAPSHOT.jar",
+          "size": 740456,
+          "sha512": "b66ca103a6df10cb31d6b9e936b2b3702c93c9eafd57fe51fdbf6b3a6548243d01e0d940d19b5b89fdce85985143f175d4223e1ffd804864600584c2882273c1",
+          "sha256": "e1c13ff8dd8e54f03155e0115f54604e67b18da38a775547bdd475ec74029f97",
+          "sha1": "f852f9a6ceb5fd2882d272c22e64cf98d373c561",
+          "md5": "c25f56a7a20e77f0bfabcdcf8d01326c"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.zaxxer",
+          "module": "HikariCP",
+          "version": {
+            "requires": "7.1.0"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.hibernate.orm",
+          "module": "hibernate-core",
+          "version": {
+            "requires": "7.4.11.Final"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-gorm-0.1.0-SNAPSHOT.jar",
+          "url": "grox-gorm-0.1.0-SNAPSHOT.jar",
+          "size": 740456,
+          "sha512": "b66ca103a6df10cb31d6b9e936b2b3702c93c9eafd57fe51fdbf6b3a6548243d01e0d940d19b5b89fdce85985143f175d4223e1ffd804864600584c2882273c1",
+          "sha256": "e1c13ff8dd8e54f03155e0115f54604e67b18da38a775547bdd475ec74029f97",
+          "sha1": "f852f9a6ceb5fd2882d272c22e64cf98d373c561",
+          "md5": "c25f56a7a20e77f0bfabcdcf8d01326c"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "grox-gorm-0.1.0-SNAPSHOT-sources.jar",
+          "url": "grox-gorm-0.1.0-SNAPSHOT-sources.jar",
+          "size": 126125,
+          "sha512": "c3d03aebe742f0a860dbe3fa6f6a65a2288b4693131d08ab8cb13702019f830453e9443a314ec0af92627c8bf454daada3e3ff6dbd484b9570e04353c6d87b2b",
+          "sha256": "c7bde59b7209f70ba3af20e9466c26508c259dd755b82d074cb95bbaed40f571",
+          "sha1": "5b1484369e757a3f239db7d4b0fe730d1fe02502",
+          "md5": "5066c8caa0dffe85165c4324196ca8ff"
+        }
+      ]
+    }
+  ]
+}
