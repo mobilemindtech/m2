@@ -1,0 +1,147 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.grox",
+    "module": "grox-markdown",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.grox",
+          "module": "grox-gsp",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.commonmark",
+          "module": "commonmark",
+          "version": {
+            "requires": "0.30.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-markdown-0.1.0-SNAPSHOT.jar",
+          "url": "grox-markdown-0.1.0-SNAPSHOT.jar",
+          "size": 19261,
+          "sha512": "8d0442748d224ba60fee4409aef9732eb5986b7c3422fc515cdd101c53efc0cbe04116074c546221bc199a8a8f411cd98385c9c540a5fddad46c623e8556184a",
+          "sha256": "b38ea34b3a6493117041d46b38d64699b1c8eca34bc1c660202c3bce1e76534c",
+          "sha1": "a04deca3a940be61d4497b2b52cde418ec3e0e15",
+          "md5": "9a90d655e38d5d9a3e6828a419a2bea9"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.commonmark",
+          "module": "commonmark-ext-gfm-tables",
+          "version": {
+            "requires": "0.30.0"
+          }
+        },
+        {
+          "group": "org.commonmark",
+          "module": "commonmark-ext-gfm-strikethrough",
+          "version": {
+            "requires": "0.30.0"
+          }
+        },
+        {
+          "group": "org.commonmark",
+          "module": "commonmark-ext-autolink",
+          "version": {
+            "requires": "0.30.0"
+          }
+        },
+        {
+          "group": "org.commonmark",
+          "module": "commonmark-ext-heading-anchor",
+          "version": {
+            "requires": "0.30.0"
+          }
+        },
+        {
+          "group": "org.commonmark",
+          "module": "commonmark-ext-yaml-front-matter",
+          "version": {
+            "requires": "0.30.0"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-gsp",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.commonmark",
+          "module": "commonmark",
+          "version": {
+            "requires": "0.30.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-markdown-0.1.0-SNAPSHOT.jar",
+          "url": "grox-markdown-0.1.0-SNAPSHOT.jar",
+          "size": 19261,
+          "sha512": "8d0442748d224ba60fee4409aef9732eb5986b7c3422fc515cdd101c53efc0cbe04116074c546221bc199a8a8f411cd98385c9c540a5fddad46c623e8556184a",
+          "sha256": "b38ea34b3a6493117041d46b38d64699b1c8eca34bc1c660202c3bce1e76534c",
+          "sha1": "a04deca3a940be61d4497b2b52cde418ec3e0e15",
+          "md5": "9a90d655e38d5d9a3e6828a419a2bea9"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "grox-markdown-0.1.0-SNAPSHOT-sources.jar",
+          "url": "grox-markdown-0.1.0-SNAPSHOT-sources.jar",
+          "size": 4309,
+          "sha512": "ef5aef3b15bfa1cebf79bd65ad4db3b2791644e5d17d218b82326de5a20be23345f0b06f9969316df1b4ccb277a256938f27c5df612d356aee6d0ce8ac344313",
+          "sha256": "7aa3c7ecc38d3e57bca18c34f35f26bd334022f8b0b4b142b793bac8f4411f23",
+          "sha1": "2a4a1785c0ebcb7192bb7e7cb189f970a06a900c",
+          "md5": "4cb52801b2ab832883f819216f168b89"
+        }
+      ]
+    }
+  ]
+}
