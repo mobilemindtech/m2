@@ -1,0 +1,140 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.grox",
+    "module": "grox-pug",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.grox",
+          "module": "grox-gsp",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "de.neuland-bfi",
+          "module": "pug4j",
+          "version": {
+            "requires": "3.1.1"
+          },
+          "excludes": [
+            {
+              "group": "org.graalvm.js",
+              "module": "*"
+            },
+            {
+              "group": "org.graalvm.polyglot",
+              "module": "*"
+            },
+            {
+              "group": "com.vladsch.flexmark",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-pug-0.1.0-SNAPSHOT.jar",
+          "url": "grox-pug-0.1.0-SNAPSHOT.jar",
+          "size": 27649,
+          "sha512": "639d84f9d07ab19e9c118814f95e0ebc61fce1261201cf1ee34aecb7bf9d2c5638802e2f6a6c01684994cde4544649e82bd553f7f193f92cf7c5d56c318348e0",
+          "sha256": "a719ea3be81480dab7efbe703d40fc3ceb981eafd20581b710d71194bffc73f6",
+          "sha1": "6d01793eaad0af909de59948124e1dd9c313b196",
+          "md5": "5af326f6f6c2f55dd170acd7a03782c0"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.grox",
+          "module": "grox-gsp",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "de.neuland-bfi",
+          "module": "pug4j",
+          "version": {
+            "requires": "3.1.1"
+          },
+          "excludes": [
+            {
+              "group": "org.graalvm.js",
+              "module": "*"
+            },
+            {
+              "group": "org.graalvm.polyglot",
+              "module": "*"
+            },
+            {
+              "group": "com.vladsch.flexmark",
+              "module": "*"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-pug-0.1.0-SNAPSHOT.jar",
+          "url": "grox-pug-0.1.0-SNAPSHOT.jar",
+          "size": 27649,
+          "sha512": "639d84f9d07ab19e9c118814f95e0ebc61fce1261201cf1ee34aecb7bf9d2c5638802e2f6a6c01684994cde4544649e82bd553f7f193f92cf7c5d56c318348e0",
+          "sha256": "a719ea3be81480dab7efbe703d40fc3ceb981eafd20581b710d71194bffc73f6",
+          "sha1": "6d01793eaad0af909de59948124e1dd9c313b196",
+          "md5": "5af326f6f6c2f55dd170acd7a03782c0"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "grox-pug-0.1.0-SNAPSHOT-sources.jar",
+          "url": "grox-pug-0.1.0-SNAPSHOT-sources.jar",
+          "size": 9101,
+          "sha512": "213313c21db635074a5a6b68a660eb26e82a8272fdb045d74e0fca4d85fb3bfdbd9e3731c746d1cd5db72c728b8704e41f703c13736872e9b74522325fbc89e3",
+          "sha256": "3e48b3f85902a306bfeceeae6a0655cae092e423231ddd598e3af88722b43731",
+          "sha1": "a8725138efa816eb7ed2ae1cf682e6d05eb3a5d2",
+          "md5": "54391d3c11cbc5cafbd4ba8204fdf8eb"
+        }
+      ]
+    }
+  ]
+}

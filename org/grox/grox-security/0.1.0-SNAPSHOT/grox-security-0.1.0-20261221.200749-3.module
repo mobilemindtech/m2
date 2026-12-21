@@ -1,0 +1,112 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.grox",
+    "module": "grox-security",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.grox",
+          "module": "grox-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-security-0.1.0-SNAPSHOT.jar",
+          "url": "grox-security-0.1.0-SNAPSHOT.jar",
+          "size": 147093,
+          "sha512": "3d6527419d00c35847b2876f1e08160edf10875047038d21eff83d0374012f0e70a304584cb5fd309cf44a4131949c019b6e880917ce87a390ce77c3dc45f32a",
+          "sha256": "596c82b72f79e5c5348bd6532e218eaf257b3161e3b88f2a45564a0254c23a05",
+          "sha1": "27ec04d3673d9b94c368f93f70e611d61fcae790",
+          "md5": "ae42a37b5dc540e52cdcad3bb0042fdb"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "at.favre.lib",
+          "module": "bcrypt",
+          "version": {
+            "requires": "0.10.2"
+          }
+        },
+        {
+          "group": "io.lettuce",
+          "module": "lettuce-core",
+          "version": {
+            "requires": "7.8.0.RELEASE"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-security-0.1.0-SNAPSHOT.jar",
+          "url": "grox-security-0.1.0-SNAPSHOT.jar",
+          "size": 147093,
+          "sha512": "3d6527419d00c35847b2876f1e08160edf10875047038d21eff83d0374012f0e70a304584cb5fd309cf44a4131949c019b6e880917ce87a390ce77c3dc45f32a",
+          "sha256": "596c82b72f79e5c5348bd6532e218eaf257b3161e3b88f2a45564a0254c23a05",
+          "sha1": "27ec04d3673d9b94c368f93f70e611d61fcae790",
+          "md5": "ae42a37b5dc540e52cdcad3bb0042fdb"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "grox-security-0.1.0-SNAPSHOT-sources.jar",
+          "url": "grox-security-0.1.0-SNAPSHOT-sources.jar",
+          "size": 38922,
+          "sha512": "332efb279d3e17e06e646f5eff7f3a421d3cf87ec3e7fd82b021649a6193a3580dd34060da15af9052fcfd5282312399b284ac606af8ebd1d456ef28d6d90c69",
+          "sha256": "24681c42ccb3696ecf499d95ca61068629b8c290796099ffae319c3d56536046",
+          "sha1": "85c633ad0cb6dce15778684b8197d413bbe17630",
+          "md5": "acb375208d0a711cdd0023c936777e8d"
+        }
+      ]
+    }
+  ]
+}
