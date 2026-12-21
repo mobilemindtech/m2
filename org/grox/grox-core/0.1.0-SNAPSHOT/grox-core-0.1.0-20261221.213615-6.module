@@ -1,0 +1,202 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.grox",
+    "module": "grox-core",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.apache.groovy",
+          "module": "groovy",
+          "version": {
+            "requires": "6.0.1"
+          }
+        },
+        {
+          "group": "org.apache.groovy",
+          "module": "groovy-json",
+          "version": {
+            "requires": "6.0.1"
+          }
+        },
+        {
+          "group": "org.apache.groovy",
+          "module": "groovy-yaml",
+          "version": {
+            "requires": "6.0.1"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.20"
+          }
+        },
+        {
+          "group": "jakarta.annotation",
+          "module": "jakarta.annotation-api",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "jakarta.servlet",
+          "module": "jakarta.servlet-api",
+          "version": {
+            "requires": "6.1.0"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-bom",
+          "version": {
+            "requires": "4.2.18.Final"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-core-0.1.0-SNAPSHOT.jar",
+          "url": "grox-core-0.1.0-SNAPSHOT.jar",
+          "size": 678986,
+          "sha512": "cc4ddf90427dab248bb87b6a5d57d2ef16077886d3aac454cdfef75d924df740fc852003f5e91e127dedafca666623ca2f6a3b9f979c90f1b67197e90f5150d8",
+          "sha256": "18f123d33846558ab8f120d18b6e2f19651a67ba3596030f1a2fdd4a19a60efb",
+          "sha1": "7806bf80b459a61cb5396c18588345c4e326ce83",
+          "md5": "a06d78dd9e9df9821b9bd14a083b64e5"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.netty",
+          "module": "netty-codec-http",
+          "version": {
+            "requires": "4.2.18.Final"
+          }
+        },
+        {
+          "group": "io.lettuce",
+          "module": "lettuce-core",
+          "version": {
+            "requires": "7.8.0.RELEASE"
+          }
+        },
+        {
+          "group": "org.apache.groovy",
+          "module": "groovy",
+          "version": {
+            "requires": "6.0.1"
+          }
+        },
+        {
+          "group": "org.apache.groovy",
+          "module": "groovy-json",
+          "version": {
+            "requires": "6.0.1"
+          }
+        },
+        {
+          "group": "org.apache.groovy",
+          "module": "groovy-yaml",
+          "version": {
+            "requires": "6.0.1"
+          }
+        },
+        {
+          "group": "org.slf4j",
+          "module": "slf4j-api",
+          "version": {
+            "requires": "2.0.20"
+          }
+        },
+        {
+          "group": "jakarta.annotation",
+          "module": "jakarta.annotation-api",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "jakarta.servlet",
+          "module": "jakarta.servlet-api",
+          "version": {
+            "requires": "6.1.0"
+          }
+        },
+        {
+          "group": "io.netty",
+          "module": "netty-bom",
+          "version": {
+            "requires": "4.2.18.Final"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-core-0.1.0-SNAPSHOT.jar",
+          "url": "grox-core-0.1.0-SNAPSHOT.jar",
+          "size": 678986,
+          "sha512": "cc4ddf90427dab248bb87b6a5d57d2ef16077886d3aac454cdfef75d924df740fc852003f5e91e127dedafca666623ca2f6a3b9f979c90f1b67197e90f5150d8",
+          "sha256": "18f123d33846558ab8f120d18b6e2f19651a67ba3596030f1a2fdd4a19a60efb",
+          "sha1": "7806bf80b459a61cb5396c18588345c4e326ce83",
+          "md5": "a06d78dd9e9df9821b9bd14a083b64e5"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "grox-core-0.1.0-SNAPSHOT-sources.jar",
+          "url": "grox-core-0.1.0-SNAPSHOT-sources.jar",
+          "size": 135306,
+          "sha512": "2d77094e859856cd3ea2e397bbcc5fa0b5d3c188b10df4c0162d06b1eddf18bdf76640a8e95305b49be5a742a5c9c49cbf32c10e24fa22a3f6bad1a8b71ff4ff",
+          "sha256": "aaafbdb5486deae3fc939a9b55e6bbd56c98035600ff3004302d4c613d26c967",
+          "sha1": "e0edb0d88f463666544de7b8362c210d5fac6651",
+          "md5": "f7ba7297b16a6c02174fba1ba99ea8b9"
+        }
+      ]
+    }
+  ]
+}
