@@ -1,0 +1,119 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.grox",
+    "module": "grox-gsp",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.grox",
+          "module": "grox-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.apache.groovy",
+          "module": "groovy-xml",
+          "version": {
+            "requires": "6.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-gsp-0.1.0-SNAPSHOT.jar",
+          "url": "grox-gsp-0.1.0-SNAPSHOT.jar",
+          "size": 276512,
+          "sha512": "d44f8c84f187e4c65f81d3b2e8c0953d8ee742d3396a6d5c9d54c29793e5bba6db1ef144a31cd6a361002dbc723a643a97eaefb5097a6dce8a3a52a5a2ba5bc2",
+          "sha256": "1140e02775db732c653f2d78b929979e8febba21ee4ddd4c807629f901a1b480",
+          "sha1": "056eece2d835abd93a22f349b8f853cacaaaf4fc",
+          "md5": "4d900fabbe32e617a1d55392fc302eda"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.sitemesh",
+          "module": "sitemesh",
+          "version": {
+            "requires": "3.2.3"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.apache.groovy",
+          "module": "groovy-xml",
+          "version": {
+            "requires": "6.0.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-gsp-0.1.0-SNAPSHOT.jar",
+          "url": "grox-gsp-0.1.0-SNAPSHOT.jar",
+          "size": 276512,
+          "sha512": "d44f8c84f187e4c65f81d3b2e8c0953d8ee742d3396a6d5c9d54c29793e5bba6db1ef144a31cd6a361002dbc723a643a97eaefb5097a6dce8a3a52a5a2ba5bc2",
+          "sha256": "1140e02775db732c653f2d78b929979e8febba21ee4ddd4c807629f901a1b480",
+          "sha1": "056eece2d835abd93a22f349b8f853cacaaaf4fc",
+          "md5": "4d900fabbe32e617a1d55392fc302eda"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "grox-gsp-0.1.0-SNAPSHOT-sources.jar",
+          "url": "grox-gsp-0.1.0-SNAPSHOT-sources.jar",
+          "size": 46787,
+          "sha512": "0e97228afff58bb291997116a03dee81c7f3fb832051cd0d5e808eb33cbb4697494feb17a70ad22be00f5c59fcfd24d7a07ff61dc14e62b1a6919c9644874384",
+          "sha256": "d7679b161439af571c6372bc88ecdc93c9adf50eb62504b553a10a732889e9eb",
+          "sha1": "c9f710384a8dcb1fa670857c356a05ab4f91e852",
+          "md5": "d3ccf787a2a7aa30c099cd3dab91ed67"
+        }
+      ]
+    }
+  ]
+}
