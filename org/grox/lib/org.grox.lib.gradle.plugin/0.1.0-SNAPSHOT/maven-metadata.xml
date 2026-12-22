@@ -3,16 +3,16 @@
   <groupId>org.grox.lib</groupId>
   <artifactId>org.grox.lib.gradle.plugin</artifactId>
   <versioning>
-    <lastUpdated>20261222031055</lastUpdated>
+    <lastUpdated>20261222141147</lastUpdated>
     <snapshot>
-      <timestamp>20261222.031055</timestamp>
-      <buildNumber>9</buildNumber>
+      <timestamp>20261222.141147</timestamp>
+      <buildNumber>10</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.1.0-20261222.031055-9</value>
-        <updated>20261222031055</updated>
+        <value>0.1.0-20261222.141147-10</value>
+        <updated>20261222141147</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
