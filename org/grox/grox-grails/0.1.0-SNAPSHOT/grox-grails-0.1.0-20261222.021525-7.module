@@ -1,0 +1,175 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.grox",
+    "module": "grox-grails",
+    "version": "0.1.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.grox",
+          "module": "grox-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-gorm",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-gsp",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-assets",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-security",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-security-gorm",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-grails-0.1.0-SNAPSHOT.jar",
+          "url": "grox-grails-0.1.0-SNAPSHOT.jar",
+          "size": 331716,
+          "sha512": "9a51895cdfe94d69838c73c4551ecfa0a3cb0d68e1668c2a1b69a6e9592707f11939e407e9ef7cd440dceea2cf85400f92d9427bce665e3cb2a894e06a710c2b",
+          "sha256": "848bc840451e6860db840e660e22f8298c514496a4571e7aa0b0cc8f2d95b02e",
+          "sha1": "6af02ddd122180affda3460bea94edc56541599b",
+          "md5": "5b8f4b8ed0d78394dfe6e30130818532"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 27,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.netty",
+          "module": "netty-codec-http",
+          "version": {
+            "requires": "4.2.18.Final"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-core",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-gorm",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-gsp",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-assets",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-security",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.grox",
+          "module": "grox-security-gorm",
+          "version": {
+            "requires": "0.1.0-SNAPSHOT"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "grox-grails-0.1.0-SNAPSHOT.jar",
+          "url": "grox-grails-0.1.0-SNAPSHOT.jar",
+          "size": 331716,
+          "sha512": "9a51895cdfe94d69838c73c4551ecfa0a3cb0d68e1668c2a1b69a6e9592707f11939e407e9ef7cd440dceea2cf85400f92d9427bce665e3cb2a894e06a710c2b",
+          "sha256": "848bc840451e6860db840e660e22f8298c514496a4571e7aa0b0cc8f2d95b02e",
+          "sha1": "6af02ddd122180affda3460bea94edc56541599b",
+          "md5": "5b8f4b8ed0d78394dfe6e30130818532"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "grox-grails-0.1.0-SNAPSHOT-sources.jar",
+          "url": "grox-grails-0.1.0-SNAPSHOT-sources.jar",
+          "size": 78928,
+          "sha512": "7421cfe3f9593c714248664208c7aa0d519172322aa06c42bba9c1a06e69898ff1035dcfb6d3df2775dc4ce51933f863066b72dfd95bf54b39ae23ac415804b5",
+          "sha256": "7f0b2e8f3eb3c67f6c8f2fb4b267fbae5cde5b2c2dcd2cfb6d699b00992e3718",
+          "sha1": "ce606b63dfbf723110c250f08ed3325763def1c8",
+          "md5": "a3d7a45d4ec73157f96555953b9d38fd"
+        }
+      ]
+    }
+  ]
+}
